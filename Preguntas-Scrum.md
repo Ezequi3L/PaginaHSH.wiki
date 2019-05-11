@@ -1,7 +1,7 @@
 # _**Sprint 1:**_
 
 ## _Semana 1 (11/05/19):_
-*Eze:
+* Eze:
 Que Hiciste la semana pasada?
 Que vas a hacer esta semana?
 Que te impide progresar?
