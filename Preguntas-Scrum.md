@@ -3,17 +3,17 @@ Scrum Master: Tomas
 
 ## _Semana 1 (11/05/19):_
 * Eze:
-1. ¿Qué Hiciste la semana pasada? Del sistema en si, nada, pero empece a formarme en el lenguaje del framework.
+1. ¿Qué hiciste la semana pasada? Del sistema en si, nada, pero empece a formarme en el lenguaje del framework.
 2. ¿Qué vas a hacer esta semana? Seguir con el curso, y empezar a hacer formularios.
 3. ¿Qué te impide progresar? El poco conocimiento sobre php en general.
            
 * Nico:
-1. ¿Qué Hiciste la semana pasada? Empece con las migraciones, y el diseño general de la pagina
+1. ¿Qué hiciste la semana pasada? Empece con las migraciones, y el diseño general de la pagina
 2. ¿Qué vas a hacer esta semana? No se cuales, pero algunas historias de usuario. quizas el listado por subastas.
 3. ¿Qué te impide progresar? no saber como empezar a hacer cada cosa.
 
 * Tomas:
-1. ¿Qué Hiciste la semana pasada? corregir algunas migraciones, y hacer algun seeder
+1. ¿Qué hiciste la semana pasada? corregir algunas migraciones, y hacer algun seeder
 2. ¿Qué vas a hacer esta semana? completar seeders y dejar factories para testear, para luego empezar con las HU
 3. ¿Qué te impide progresar? que todavia no estoy familiarizado con el lenguaje que utilizaremos
 
