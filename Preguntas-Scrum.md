@@ -1,5 +1,5 @@
 # _**Sprint 1:**_
-Scrum Master: Tomas
+Scrum Master: Tomás
 
 ## _Semana 1 (11/05/19):_
 * Eze:
@@ -21,4 +21,4 @@ Scrum Master: Tomas
 Scrum Master: Ezequiel
 
 # _**Sprint 3:**_
-Scrum Master: Nicolas
+Scrum Master: Nicolás
