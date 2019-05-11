@@ -1,4 +1,5 @@
 # _**Sprint 1:**_
+Scrum Master: Tomas
 
 ## _Semana 1 (11/05/19):_
 * Eze:
