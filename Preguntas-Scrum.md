@@ -2,17 +2,17 @@
 
 ## _Semana 1 (11/05/19):_
 * Eze:
-Que Hiciste la semana pasada?
-Que vas a hacer esta semana?
-Que te impide progresar?
+1. Que Hiciste la semana pasada?
+2. Que vas a hacer esta semana?
+3. Que te impide progresar?
            
 * Nico:
-Que Hiciste la semana pasada?
-Que vas a hacer esta semana?
-Que te impide progresar?
+1. Que Hiciste la semana pasada?
+2. Que vas a hacer esta semana?
+3. Que te impide progresar?
 
 * Tomas:
-Que Hiciste la semana pasada?
-Que vas a hacer esta semana?
-Que te impide progresar?
+1. Que Hiciste la semana pasada?
+2. Que vas a hacer esta semana?
+3. Que te impide progresar?
 
