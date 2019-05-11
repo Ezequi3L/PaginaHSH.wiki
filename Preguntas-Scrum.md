@@ -1,24 +1,24 @@
 # _**Sprint 1:**_
-Scrum Master: Tomás
+Scrum Master: Tomas
 
 ## _Semana 1 (11/05/19):_
 * Eze:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. Que Hiciste la semana pasada? Del sistema en si, nada, pero empece a formarme en el lenguaje del framework.
+2. Que vas a hacer esta semana? Seguir con el curso, y empezar a hacer formularios.
+3. Que te impide progresar? El poco conocimiento sobre php en general.
            
 * Nico:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. Que Hiciste la semana pasada? Empece con las migraciones, y el diseño general de la pagina
+2. Que vas a hacer esta semana? No se cuales, pero algunas historias de usuario. quizas el listado por subastas.
+3. Que te impide progresar? no saber como empezar a hacer cada cosa.
 
 * Tomas:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. Que Hiciste la semana pasada? corregir algunas migraciones, y hacer algun seeder
+2. Que vas a hacer esta semana? completar seeders y dejar factories para testear, para luego empezar con las HU
+3. Que te impide progresar? que todavia no estoy familiarizado con el lenguaje que utilizaremos
 
 # _**Sprint 2:**_
 Scrum Master: Ezequiel
 
 # _**Sprint 3:**_
-Scrum Master: Nicolás
+Scrum Master: Nicolas
