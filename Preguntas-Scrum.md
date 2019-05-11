@@ -17,3 +17,8 @@ Scrum Master: Tomas
 2. Que vas a hacer esta semana?
 3. Que te impide progresar?
 
+# _**Sprint 1:**_
+Scrum Master: Ezequiel
+
+# _**Sprint 1:**_
+Scrum Master: Nicolas
