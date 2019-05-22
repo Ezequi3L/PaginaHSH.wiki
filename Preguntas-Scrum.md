@@ -20,9 +20,9 @@ Scrum Master: Tomas
 ## _Semana 1 (18/05/19):_
 
 * Eze:
-1. ¿Qué hiciste la semana pasada? 
-2. ¿Qué vas a hacer esta semana? 
-3. ¿Qué te impide progresar? 
+1. ¿Qué hiciste la semana pasada? Terminar mi formación en el lenguaje de php y avanzar con respecto al manejo de laravel.
+2. ¿Qué vas a hacer esta semana? Terminar de aprender como es el funcionamiento de laravel e intentar desarrollar funciones como la baja de residencia.
+3. ¿Qué te impide progresar? La poca práctica con el framework y php en general.
            
 * Nico:
 1. ¿Qué hiciste la semana pasada? El listado de subastas, el alta de residencias, programar subasta y realizar oferta.  
