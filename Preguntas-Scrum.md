@@ -17,6 +17,23 @@ Scrum Master: Tomas
 2. ¿Qué vas a hacer esta semana? completar seeders y dejar factories para testear, para luego empezar con las HU
 3. ¿Qué te impide progresar? que todavia no estoy familiarizado con el lenguaje que utilizaremos
 
+## _Semana 1 (18/05/19):_
+
+* Eze:
+1. ¿Qué hiciste la semana pasada? 
+2. ¿Qué vas a hacer esta semana? 
+3. ¿Qué te impide progresar? 
+           
+* Nico:
+1. ¿Qué hiciste la semana pasada? El listado de subastas, el alta de residencias, programar subasta y realizar oferta.  
+2. ¿Qué vas a hacer esta semana? Modificar residencia, modificar subasta, y las HU que alcance a hacer.
+3. ¿Qué te impide progresar? El poco tiempo disponible para programar.
+
+* Tomas:
+1. ¿Qué hiciste la semana pasada? 
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar? 
+
 # _**Sprint 2:**_
 Scrum Master: Ezequiel
 
