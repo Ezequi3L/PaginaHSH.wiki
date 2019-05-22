@@ -17,7 +17,7 @@ Scrum Master: Tomas
 2. ¿Qué vas a hacer esta semana? completar seeders y dejar factories para testear, para luego empezar con las HU
 3. ¿Qué te impide progresar? que todavia no estoy familiarizado con el lenguaje que utilizaremos
 
-## _Semana 1 (18/05/19):_
+## _Semana 2 (18/05/19):_
 
 * Eze:
 1. ¿Qué hiciste la semana pasada? Terminar mi formación en el lenguaje de php y avanzar con respecto al manejo de laravel.
@@ -30,10 +30,10 @@ Scrum Master: Tomas
 3. ¿Qué te impide progresar? El poco tiempo disponible para programar.
 
 * Tomas:
-1. ¿Qué hiciste la semana pasada? 
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar? 
-
+1. ¿Qué hiciste la semana pasada? Termine los seeders y factories.
+2. ¿Qué vas a hacer esta semana? La busqueda implementada para subastas, y tratar de hacer el select de manera dinamica para el alta de la residencia
+3. ¿Qué te impide progresar?
+No saber mucho de javascript, y el tiempo que le puedo dedicar al proyecto.
 # _**Sprint 2:**_
 Scrum Master: Ezequiel
 
