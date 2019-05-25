@@ -55,7 +55,23 @@ Scrum Master: Ezequiel
 2. ¿Qué vas a hacer esta semana?
 3. ¿Qué te impide progresar?
 
-## _Semana 1 (1/06/19):_
+## _Semana 2 (1/06/19):_
+* Eze:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+           
+* Nico:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+
+* Tomas:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+
+## _Semana 3 (8/06/19):_
 * Eze:
 1. ¿Qué hiciste la semana pasada?
 2. ¿Qué vas a hacer esta semana?
