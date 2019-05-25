@@ -34,8 +34,43 @@ Scrum Master: Tomas
 2. ¿Qué vas a hacer esta semana? La busqueda implementada para subastas, y tratar de hacer el select de manera dinamica para el alta de la residencia
 3. ¿Qué te impide progresar?
 No saber mucho de javascript, y el tiempo que le puedo dedicar al proyecto.
+
+
 # _**Sprint 2:**_
 Scrum Master: Ezequiel
+
+## _Semana 1 (25/05/19):_
+* Eze:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+           
+* Nico:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+
+* Tomas:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+
+## _Semana 1 (1/06/19):_
+* Eze:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+           
+* Nico:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+
+* Tomas:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+
 
 # _**Sprint 3:**_
 Scrum Master: Nicolas
