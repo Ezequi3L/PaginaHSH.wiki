@@ -51,9 +51,9 @@ Scrum Master: Ezequiel
 3. ¿Qué te impide progresar?
 
 * Tomas:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada?arregle la busqueda por ubicacion, y deje andando la baja de residencias
+2. ¿Qué vas a hacer esta semana? terminar de arreglar los problemas que tuvimos el sprint pasado
+3. ¿Qué te impide progresar? el poco tiempo que le puedo dedicar el fin de semana.
 
 ## _Semana 2 (1/06/19):_
 * Eze:
