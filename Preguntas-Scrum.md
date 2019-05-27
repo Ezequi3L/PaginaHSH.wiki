@@ -46,9 +46,9 @@ Scrum Master: Ezequiel
 3. ¿Qué te impide progresar?
            
 * Nico:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada? Modificar residencia y subasta, y adjudicar subasta. Vista y de los detalles y edición de residencia y edición de subasta. Vista de las fotos.
+2. ¿Qué vas a hacer esta semana? Arreglar los problemas que quedaron pendientes.
+3. ¿Qué te impide progresar? Cursar otras materias...
 
 * Tomas:
 1. ¿Qué hiciste la semana pasada?arregle la busqueda por ubicacion, y deje andando la baja de residencias
