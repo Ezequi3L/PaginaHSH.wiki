@@ -67,9 +67,9 @@ Scrum Master: Ezequiel
 3. ¿Qué te impide progresar? La falta de conocimiento sobre cuestiones específicas, por ejemplo enviar mails automáticamente.
 
 * Tomas:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada? practicamente nada
+2. ¿Qué vas a hacer esta semana? tratar de finalizar la busqueda y seguir mirando que hacer
+3. ¿Qué te impide progresar? se me dificulta ver que cosas ir haciendo
 
 ## _Semana 3 (8/06/19):_
 * Eze:
