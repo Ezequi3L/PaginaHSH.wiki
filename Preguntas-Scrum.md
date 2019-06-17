@@ -87,6 +87,23 @@ Scrum Master: Ezequiel
 2. ¿Qué vas a hacer esta semana? tratar de hacer lo referente a las reservas seguramente
 3. ¿Qué te impide progresar? el tiempo disponible y las ganas que a veces faltan..
 
+## _Semana 4 (15/06/19):_
+* Eze:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+           
+* Nico:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+
+* Tomas:
+1. ¿Qué hiciste la semana pasada? nada
+2. ¿Qué vas a hacer esta semana? terminar todo lo posible para el sprint
+3. ¿Qué te impide progresar? no tuve tiempo libre
+
 
 # _**Sprint 3:**_
+
 Scrum Master: Nicolas
