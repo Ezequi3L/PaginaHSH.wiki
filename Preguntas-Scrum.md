@@ -78,9 +78,9 @@ Scrum Master: Ezequiel
 3. ¿Qué te impide progresar?
            
 * Nico:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada? No mucho...
+2. ¿Qué vas a hacer esta semana? Terminar el adjudicar subasta y hacer las restricciones según el tipo de usuario.
+3. ¿Qué te impide progresar? Tuve varios parciales de otras materias y me faltó tiempo para programar.
 
 * Tomas:
 1. ¿Qué hiciste la semana pasada? cambie las ubicaciones(de estar precargadas a tener que cargarlas automaticamente)
@@ -94,9 +94,9 @@ Scrum Master: Ezequiel
 3. ¿Qué te impide progresar?
            
 * Nico:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada? Terminar detalles de algunas HU y todo lo referente a los permisos para acceder a las rutas y los botones que aparecen o no dependiendo del usuario logueado.
+2. ¿Qué vas a hacer esta semana? Lo que falte para el fin del sprint, y acomodar cosas de diseño.
+3. ¿Qué te impide progresar? Cosas específicas del framework que no sé utilizar.
 
 * Tomas:
 1. ¿Qué hiciste la semana pasada? nada
@@ -105,5 +105,20 @@ Scrum Master: Ezequiel
 
 
 # _**Sprint 3:**_
+Scrum Master: Nicolás
 
-Scrum Master: Nicolas
+## _Semana 1 (22/06/19):_
+* Eze:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+           
+* Nico:
+1. ¿Qué hiciste la semana pasada? El sistema de enviar correos y notificaciones a los clientes.
+2. ¿Qué vas a hacer esta semana? Terminar lo que quedó pendiente del sprint anterior.
+3. ¿Qué te impide progresar? Últimamente nada
+
+* Tomas:
+1. ¿Qué hiciste la semana pasada? 
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar? 
