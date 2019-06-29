@@ -109,9 +109,9 @@ Scrum Master: Nicolás
 
 ## _Semana 1 (22/06/19):_
 * Eze:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada?Arreglar cosas pendientes del sprint anterior.
+2. ¿Qué vas a hacer esta semana?Empezar con las funcionalidades del tercer sprint.
+3. ¿Qué te impide progresar?Nada.
            
 * Nico:
 1. ¿Qué hiciste la semana pasada? El sistema de enviar correos y notificaciones a los clientes.
@@ -122,3 +122,19 @@ Scrum Master: Nicolás
 1. ¿Qué hiciste la semana pasada? nada
 2. ¿Qué vas a hacer esta semana? terminar el buscador y ver si queda mucho mas
 3. ¿Qué te impide progresar? no mucho, solamente no me puse a hacer mucho
+
+## _Semana 2 (29/06/19):_
+* Eze:
+1. ¿Qué hiciste la semana pasada?Terminar de arreglar funcionalidades del sprint anterior, como el adjudicar. Las HotSales en general, crear una, comprarla, eliminarla, listado. Alta, baja de un admin, baja de un usuario y cancerlar reserva.
+2. ¿Qué vas a hacer esta semana?No queda mucho, iré probando las funcionalidades y agregando botones de confirmación para ciertas acciones
+3. ¿Qué te impide progresar?Nada.
+           
+* Nico:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
+
+* Tomas:
+1. ¿Qué hiciste la semana pasada?
+2. ¿Qué vas a hacer esta semana?
+3. ¿Qué te impide progresar?
