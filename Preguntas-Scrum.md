@@ -154,19 +154,3 @@ Scrum Master: Nicolás
 1. ¿Qué hiciste la semana pasada?
 2. ¿Qué vas a hacer esta semana?
 3. ¿Qué te impide progresar?
-
-## _Semana 4 (13/07/19):_
-* Eze:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
-           
-* Nico:
-1. ¿Qué hiciste la semana pasada? 
-2. ¿Qué vas a hacer esta semana? 
-3. ¿Qué te impide progresar?
-
-* Tomas:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
