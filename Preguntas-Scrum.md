@@ -130,9 +130,9 @@ Scrum Master: Nicolás
 3. ¿Qué te impide progresar?Nada.
            
 * Nico:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada? Corregir algunos detalles de la aplicación.
+2. ¿Qué vas a hacer esta semana? Testear las funcionalidades que vamos a presentar en la demo.
+3. ¿Qué te impide progresar? Nada.
 
 * Tomas:
 1. ¿Qué hiciste la semana pasada?
