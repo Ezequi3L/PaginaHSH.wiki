@@ -141,9 +141,9 @@ Scrum Master: Nicolás
 
 ## _Semana 3 (6/07/19):_
 * Eze:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada?Ir testando las funcionalidades de la página y cargar los usuarios "preexistentes" del sistema
+2. ¿Qué vas a hacer esta semana?Seguir testeando la página en general
+3. ¿Qué te impide progresar?nada
            
 * Nico:
 1. ¿Qué hiciste la semana pasada? Fui probando algunas funciones para asegurarme de que cumplan con la especificación.
