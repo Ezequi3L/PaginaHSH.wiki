@@ -135,9 +135,9 @@ Scrum Master: Nicolás
 3. ¿Qué te impide progresar? Nada.
 
 * Tomas:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada? termine el buscador
+2. ¿Qué vas a hacer esta semana? no mucho, creo que esta todo liquidado
+3. ¿Qué te impide progresar? nada
 
 ## _Semana 3 (6/07/19):_
 * Eze:
@@ -151,6 +151,6 @@ Scrum Master: Nicolás
 3. ¿Qué te impide progresar? Nada.
 
 * Tomas:
-1. ¿Qué hiciste la semana pasada?
-2. ¿Qué vas a hacer esta semana?
-3. ¿Qué te impide progresar?
+1. ¿Qué hiciste la semana pasada? nada, encontre unos bugs demas en el buscador
+2. ¿Qué vas a hacer esta semana? terminar de debuguear lo que se necesite
+3. ¿Qué te impide progresar? las ganas de que termine el semestre jaj
